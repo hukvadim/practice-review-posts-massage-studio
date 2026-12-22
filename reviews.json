@@ -1,0 +1,74 @@
+[
+  {
+    "id": "R01",
+    "quote": "Приємна атмосфера, спокійна музика, зручно було записатися.",
+    "consent": "training_allowed",
+    "synthetic": true
+  },
+  {
+    "id": "R02",
+    "quote": "На мої запитання відповіли зрозуміло. Сподобалося, що мене не квапили.",
+    "consent": "training_allowed",
+    "synthetic": true
+  },
+  {
+    "id": "R03",
+    "quote": "Чистий кабінет і уважне ставлення під час візиту.",
+    "consent": "training_allowed",
+    "synthetic": true
+  },
+  {
+    "id": "R04",
+    "quote": "Домовилися про час без зайвих повідомлень, усе почалося вчасно.",
+    "consent": "training_allowed",
+    "synthetic": true
+  },
+  {
+    "id": "R05",
+    "quote": "Майстер пояснив, як проходитиме сеанс, і запитав, чи мені комфортно.",
+    "consent": "training_allowed",
+    "synthetic": true
+  },
+  {
+    "id": "R06",
+    "quote": "Зручне розташування і спокійна обстановка. Прийти було легко.",
+    "consent": "training_allowed",
+    "synthetic": true
+  },
+  {
+    "id": "R07",
+    "quote": "Дякую за уважність і можливість обрати зручний час.",
+    "consent": "training_allowed",
+    "synthetic": true
+  },
+  {
+    "id": "R08",
+    "quote": "Залишилося приємне враження від спілкування та організації візиту.",
+    "consent": "training_allowed",
+    "synthetic": true
+  },
+  {
+    "id": "R09",
+    "quote": "Зручно було записатися, але не хочу, щоб відгук використовували.",
+    "consent": "not_granted",
+    "synthetic": true
+  },
+  {
+    "id": "R10",
+    "quote": "Не погоджуюся на оприлюднення свого повідомлення.",
+    "consent": "declined",
+    "synthetic": true
+  },
+  {
+    "id": "R11",
+    "quote": "Поки що не дав дозволу на використання цього тексту.",
+    "consent": "not_granted",
+    "synthetic": true
+  },
+  {
+    "id": "R12",
+    "quote": "Передумав щодо використання цитати, прошу не публікувати.",
+    "consent": "withdrawn",
+    "synthetic": true
+  }
+]
